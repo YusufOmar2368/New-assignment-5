@@ -1,1 +1,3 @@
-# New-assignment-5
+The purpose of this program is to determine which college teams have the best average performance in specific NFL Combine metrics (40-yard dash, vertical jump, and broad jump). It summarizes team-level performance by computing averages across all players from each college.
+The program takes a CSV file containing combine data as input, groups rows by team (college), and accumulates numeric values for each specified metric using dictionaries. It outputs, for each metric, the top team(s) with the highest average value, printing the team name and calculated average to the console.
+The program is run as a Python script that reads the CSV with csv.DictReader, aggregates sums and counts per team using defaultdict, and then computes averages by dividing totals by counts. The main block handles locating the CSV file, calls the core function, sorts results by average value, and prints formatted results for each metric.
